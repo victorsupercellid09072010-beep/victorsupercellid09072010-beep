@@ -10,7 +10,6 @@
 ![Games](https://shields.io)
 ![Gastronomia](https://shields.io)
 
-*"Constância nos treinos, foco no código e sempre pronto para um novo desafio."*
 
 </div>
 
