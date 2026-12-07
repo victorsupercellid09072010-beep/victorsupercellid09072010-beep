@@ -1,68 +1,68 @@
 
-# 👋 E aí? Eu sou o Victor Gabriel!
+# 👨‍💻 Olá! Eu sou Victor Gabriel
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+perfil!;Desenvolvedor+em+evolu%C3%A7%C3%A3o;Apaixonado+por+tecnologia+e+programa%C3%A7%C3%A3o" alt="Animação de apresentação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Estudante+de+Desenvolvimento+de+Sistemas;Apaixonado+por+Tecnologia;Em+constante+aprendizado+e+evolu%C3%A7%C3%A3o" alt="Apresentação animada" />
 
   <br/>
 
-  ![Tecnologia](https://img.shields.io/badge/Tecnologia-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-  ![Treinos](https://img.shields.io/badge/Treinos-FF4500?style=for-the-badge&logo=strong&logoColor=white)
-  ![Games](https://img.shields.io/badge/Games-8A2BE2?style=for-the-badge&logo=steam&logoColor=white)
-  ![Gastronomia](https://img.shields.io/badge/Gastronomia-2E8B57?style=for-the-badge&logo=foodpanda&logoColor=white)
+  ![Profile Views](https://komarev.com/ghpvc/?username=VictorGabriel09&color=0078D4&style=flat-square&label=Visualizações+do+perfil)
 
 </div>
 
 ---
 
-## 🚀 Sobre mim
+## Sobre mim
 
-Olá! Sou **Victor Gabriel**, entusiasta de tecnologia e programação em constante evolução.
+Olá! Sou **Victor Gabriel**, estudante de **Desenvolvimento de Sistemas** na **EEEP Maria Carmem Vieira Moreira**, onde curso o ensino médio integrado à formação técnica.
 
-Estou sempre buscando desenvolver minhas habilidades técnicas, criar projetos práticos e aprender novas ferramentas para crescer como desenvolvedor.
+Tenho interesse pela área de tecnologia e desenvolvimento de software, buscando constantemente aprimorar meus conhecimentos em programação, lógica computacional e criação de soluções tecnológicas.
 
-Fora das telas, sou movido por três coisas essenciais:
-
-- 💪 **Treinos:** Onde pratico disciplina, foco e superação de limites.
-- 🎮 **Games:** Meu espaço para relaxar, desenvolver o raciocínio e explorar estratégias.
-- 🍔 **Gastronomia:** Porque ninguém mantém o foco no código ou nos treinos de estômago vazio!
+Atualmente, estou construindo minha trajetória como desenvolvedor, explorando novas ferramentas, desenvolvendo projetos práticos e aprendendo algo novo a cada dia.
 
 ---
 
-## 🎯 Meus objetivos
+## Formação acadêmica
 
-- 🚀 Evoluir constantemente na programação e construir um portfólio sólido.
-- 💻 Dominar minhas principais ferramentas de desenvolvimento.
-- 🤝 Conectar-me com outros desenvolvedores.
-- 🧠 Aprender novas tecnologias e desenvolver projetos interessantes.
-- 🌎 Contribuir com a comunidade de programação.
+- 🏫 **Instituição:** EEEP Maria Carmem Vieira Moreira
+- 💻 **Curso técnico:** Desenvolvimento de Sistemas
+- 🎯 **Foco:** Programação e desenvolvimento de software
 
 ---
 
-## 🛠️ Tecnologias em aprendizado
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css,python,git,github,vscode" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,python,git,github,vscode" alt="Tecnologias e ferramentas" />
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## Atualmente estudando
 
-<div align="center">
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VictorGabriel09&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" />
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorGabriel09&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
-
-</div>
+- 💻 Lógica de programação e algoritmos.
+- 🌐 Desenvolvimento Web (HTML e CSS).
+- 🐍 Programação com Python.
+- 🔧 Controle de versão com Git e GitHub.
+- 🧠 Fundamentos de desenvolvimento de sistemas.
 
 ---
 
-## 📫 Onde me encontrar
+## Objetivos profissionais
+
+- 🚀 Aprimorar minhas habilidades em desenvolvimento de software.
+- 💡 Desenvolver projetos práticos e soluções tecnológicas.
+- 📂 Construir um portfólio com meus projetos e aprendizados.
+- 🤝 Colaborar com outros desenvolvedores.
+- 📈 Evoluir constantemente na área de tecnologia.
+
+---
+
+
+## Entre em contato comigo:
 
 <div align="center">
 
@@ -76,12 +76,3 @@ Fora das telas, sou movido por três coisas essenciais:
 
 </div>
 
----
-
-<div align="center">
-
-  ### ⚡ "A evolução acontece quando você nunca para de aprender."
-
-  ![Visitas ao perfil](https://komarev.com/ghpvc/?username=VictorGabriel09&color=0078D4&style=for-the-badge&label=VISITAS+AO+PERFIL)
-
-</div>
