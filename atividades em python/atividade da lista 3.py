@@ -1,3 +1,5 @@
+'''ATIVIDADE PARA LISTAR DADOS'''
+
 convidados = []
 for i in range(3):
     nome = input(f"Digite o nome do {i+1}º convidado: ")
