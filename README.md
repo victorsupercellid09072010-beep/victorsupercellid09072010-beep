@@ -1,4 +1,4 @@
-# 👨‍💻 Olá! Eu sou Victor Gabriel
+# Olá! Eu sou Victor Gabriel
 
 <div align="center">
 
@@ -24,9 +24,9 @@ Atualmente, estou construindo minha trajetória como desenvolvedor, explorando n
 
 ## Formação acadêmica
 
-- 🏫 **Instituição:** EEEP Maria Carmem Vieira Moreira
-- 💻 **Curso técnico:** Desenvolvimento de Sistemas
-- 🎯 **Foco:** Programação e desenvolvimento de software
+-  **Instituição:** EEEP Maria Carmem Vieira Moreira
+- **Curso técnico:** Desenvolvimento de Sistemas
+-  **Foco:** Programação e desenvolvimento de software
 
 ---
 
@@ -42,21 +42,21 @@ Atualmente, estou construindo minha trajetória como desenvolvedor, explorando n
 
 ## Atualmente estudando
 
-- 💻 Lógica de programação e algoritmos.
-- 🌐 Desenvolvimento Web (HTML e CSS).
-- 🐍 Programação com Python.
-- 🔧 Controle de versão com Git e GitHub.
-- 🧠 Fundamentos de desenvolvimento de sistemas.
+- Lógica de programação e algoritmos.
+-  Desenvolvimento Web (HTML e CSS).
+- Programação com Python.
+-  Controle de versão com Git e GitHub.
+-  Fundamentos de desenvolvimento de sistemas.
 
 ---
 
 ## Objetivos profissionais
 
-- 🚀 Aprimorar minhas habilidades em desenvolvimento de software.
-- 💡 Desenvolver projetos práticos e soluções tecnológicas.
-- 📂 Construir um portfólio com meus projetos e aprendizados.
-- 🤝 Colaborar com outros desenvolvedores.
-- 📈 Evoluir constantemente na área de tecnologia.
+- Aprimorar minhas habilidades em desenvolvimento de software.
+- Desenvolver projetos práticos e soluções tecnológicas.
+- Construir um portfólio com meus projetos e aprendizados.
+- Colaborar com outros desenvolvedores.
+- Evoluir constantemente na área de tecnologia.
 
 ---
 
